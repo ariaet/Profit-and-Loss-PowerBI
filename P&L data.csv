@@ -1,0 +1,999 @@
+Date,Department,Category,Vendor,Cost_Center,Actual,Target,Revenue/Expense
+2023-07-01,Sales,Revenue,Product & Services Revenue,CCREV01,250000,260000,Revenue
+2023-07-01,Sales,Travel,Delta Airlines,CC1001,-18000,-18900,Expense
+2023-07-01,IT,Software Licences and IT,Microsoft,CC2001,-40000,-42000,Expense
+2023-07-01,Operations,Contracts,Accenture,CC3001,-105000,-110250,Expense
+2023-07-01,Finance,Other Expenses,Deloitte,CC5001,-14000,-14700,Expense
+2023-08-01,Sales,Revenue,Product & Services Revenue,CCREV01,255000,265200,Revenue
+2023-08-01,Sales,Travel,Lufthansa,CC1001,-18300,-19215,Expense
+2023-08-01,IT,Software Licences and IT,Amazon AWS,CC2001,-41000,-43050,Expense
+2023-08-01,Operations,Contracts,Capgemini,CC3001,-108000,-113400,Expense
+2023-08-01,Finance,Other Expenses,KPMG,CC5001,-14200,-14910,Expense
+2023-09-01,Sales,Revenue,Product & Services Revenue,CCREV01,260000,270400,Revenue
+2023-09-01,Sales,Travel,Emirates,CC1001,-18600,-19530,Expense
+2023-09-01,IT,Software Licences and IT,Oracle,CC2001,-42000,-44100,Expense
+2023-09-01,Operations,Contracts,TCS,CC3001,-111000,-116550,Expense
+2023-09-01,Finance,Other Expenses,EY,CC5001,-14400,-15120,Expense
+2023-10-01,Sales,Revenue,Product & Services Revenue,CCREV01,265000,275600,Revenue
+2023-10-01,Sales,Travel,United Airlines,CC1001,-18900,-19845,Expense
+2023-10-01,IT,Software Licences and IT,Google Cloud,CC2001,-43000,-45150,Expense
+2023-10-01,Operations,Contracts,Infosys,CC3001,-114000,-119700,Expense
+2023-10-01,Finance,Other Expenses,PwC,CC5001,-14600,-15330,Expense
+2023-11-01,Sales,Revenue,Product & Services Revenue,CCREV01,270000,280800,Revenue
+2023-11-01,Sales,Travel,Air France,CC1001,-19200,-20160,Expense
+2023-11-01,IT,Software Licences and IT,SAP,CC2001,-44000,-46200,Expense
+2023-11-01,Operations,Contracts,IBM,CC3001,-117000,-122850,Expense
+2023-11-01,Finance,Other Expenses,Baker Tilly,CC5001,-14800,-15540,Expense
+2023-12-01,Sales,Revenue,Product & Services Revenue,CCREV01,275000,286000,Revenue
+2023-12-01,Sales,Travel,Singapore Airlines,CC1001,-19500,-20475,Expense
+2023-12-01,IT,Software Licences and IT,Cisco,CC2001,-45000,-47250,Expense
+2023-12-01,Operations,Contracts,Wipro,CC3001,-120000,-126000,Expense
+2023-12-01,Finance,Other Expenses,Grant Thornton,CC5001,-15000,-15750,Expense
+2024-01-01,Sales,Revenue,Product & Services Revenue,CCREV01,285000,296400,Revenue
+2024-01-01,Sales,Travel,Delta Airlines,CC1001,-19800,-20790,Expense
+2024-01-01,IT,Software Licences and IT,Microsoft,CC2001,-46000,-48300,Expense
+2024-01-01,Operations,Contracts,Accenture,CC3001,-123000,-129150,Expense
+2024-01-01,Finance,Other Expenses,Deloitte,CC5001,-15200,-15960,Expense
+2024-02-01,Sales,Revenue,Product & Services Revenue,CCREV01,290000,301600,Revenue
+2024-02-01,Sales,Travel,Lufthansa,CC1001,-20100,-21105,Expense
+2024-02-01,IT,Software Licences and IT,Amazon AWS,CC2001,-47000,-49350,Expense
+2024-02-01,Operations,Contracts,Capgemini,CC3001,-126000,-132300,Expense
+2024-02-01,Finance,Other Expenses,KPMG,CC5001,-15400,-16170,Expense
+2024-03-01,Sales,Revenue,Product & Services Revenue,CCREV01,295000,306800,Revenue
+2024-03-01,Sales,Travel,Emirates,CC1001,-20400,-21420,Expense
+2024-03-01,IT,Software Licences and IT,Oracle,CC2001,-48000,-50400,Expense
+2024-03-01,Operations,Contracts,TCS,CC3001,-129000,-135450,Expense
+2024-03-01,Finance,Other Expenses,EY,CC5001,-15600,-16380,Expense
+2024-04-01,Sales,Revenue,Product & Services Revenue,CCREV01,305000,317200,Revenue
+2024-04-01,Sales,Travel,United Airlines,CC1001,-20700,-21735,Expense
+2024-04-01,IT,Software Licences and IT,Google Cloud,CC2001,-49000,-51450,Expense
+2024-04-01,Operations,Contracts,Infosys,CC3001,-132000,-138600,Expense
+2024-04-01,Finance,Other Expenses,PwC,CC5001,-15800,-16590,Expense
+2024-05-01,Sales,Revenue,Product & Services Revenue,CCREV01,310000,322400,Revenue
+2024-05-01,Sales,Travel,Air France,CC1001,-21000,-22050,Expense
+2024-05-01,IT,Software Licences and IT,SAP,CC2001,-50000,-52500,Expense
+2024-05-01,Operations,Contracts,IBM,CC3001,-135000,-141750,Expense
+2024-05-01,Finance,Other Expenses,Baker Tilly,CC5001,-16000,-16800,Expense
+2024-06-01,Sales,Revenue,Product & Services Revenue,CCREV01,320000,332800,Revenue
+2024-06-01,Sales,Travel,Singapore Airlines,CC1001,-21300,-22365,Expense
+2024-06-01,IT,Software Licences and IT,Cisco,CC2001,-51000,-53550,Expense
+2024-06-01,Operations,Contracts,Wipro,CC3001,-138000,-144900,Expense
+2024-06-01,Finance,Other Expenses,Grant Thornton,CC5001,-16200,-17010,Expense
+2024-07-01,Sales,Revenue,Product & Services Revenue,CCREV01,330000,343200,Revenue
+2024-07-01,Sales,Travel,Delta Airlines,CC1001,-21600,-22680,Expense
+2024-07-01,IT,Software Licences and IT,Microsoft,CC2001,-52000,-54600,Expense
+2024-07-01,Operations,Contracts,Accenture,CC3001,-141000,-148050,Expense
+2024-07-01,Finance,Other Expenses,Deloitte,CC5001,-16400,-17220,Expense
+2024-08-01,Sales,Revenue,Product & Services Revenue,CCREV01,335000,348400,Revenue
+2024-08-01,Sales,Travel,Lufthansa,CC1001,-21900,-22995,Expense
+2024-08-01,IT,Software Licences and IT,Amazon AWS,CC2001,-53000,-55650,Expense
+2024-08-01,Operations,Contracts,Capgemini,CC3001,-144000,-151200,Expense
+2024-08-01,Finance,Other Expenses,KPMG,CC5001,-16600,-17430,Expense
+2024-09-01,Sales,Revenue,Product & Services Revenue,CCREV01,340000,353600,Revenue
+2024-09-01,Sales,Travel,Emirates,CC1001,-22200,-23310,Expense
+2024-09-01,IT,Software Licences and IT,Oracle,CC2001,-54000,-56700,Expense
+2024-09-01,Operations,Contracts,TCS,CC3001,-147000,-154350,Expense
+2024-09-01,Finance,Other Expenses,EY,CC5001,-16800,-17640,Expense
+2024-10-01,Sales,Revenue,Product & Services Revenue,CCREV01,350000,364000,Revenue
+2024-10-01,Sales,Travel,United Airlines,CC1001,-22500,-23625,Expense
+2024-10-01,IT,Software Licences and IT,Google Cloud,CC2001,-55000,-57750,Expense
+2024-10-01,Operations,Contracts,Infosys,CC3001,-150000,-157500,Expense
+2024-10-01,Finance,Other Expenses,PwC,CC5001,-17000,-17850,Expense
+2024-11-01,Sales,Revenue,Product & Services Revenue,CCREV01,355000,369200,Revenue
+2024-11-01,Sales,Travel,Air France,CC1001,-22800,-23940,Expense
+2024-11-01,IT,Software Licences and IT,SAP,CC2001,-56000,-58800,Expense
+2024-11-01,Operations,Contracts,IBM,CC3001,-153000,-160650,Expense
+2024-11-01,Finance,Other Expenses,Baker Tilly,CC5001,-17200,-18060,Expense
+2024-12-01,Sales,Revenue,Product & Services Revenue,CCREV01,365000,379600,Revenue
+2024-12-01,Sales,Travel,Singapore Airlines,CC1001,-23100,-24255,Expense
+2024-12-01,IT,Software Licences and IT,Cisco,CC2001,-57000,-59850,Expense
+2024-12-01,Operations,Contracts,Wipro,CC3001,-156000,-163800,Expense
+2024-12-01,Finance,Other Expenses,Grant Thornton,CC5001,-17400,-18270,Expense
+2025-01-01,Sales,Revenue,Product & Services Revenue,CCREV01,380000,395200,Revenue
+2025-01-01,Sales,Travel,Delta Airlines,CC1001,-23400,-24570,Expense
+2025-01-01,IT,Software Licences and IT,Microsoft,CC2001,-58000,-60900,Expense
+2025-01-01,Operations,Contracts,Accenture,CC3001,-159000,-166950,Expense
+2025-01-01,Finance,Other Expenses,Deloitte,CC5001,-17600,-18480,Expense
+2025-02-01,Sales,Revenue,Product & Services Revenue,CCREV01,385000,400400,Revenue
+2025-02-01,Sales,Travel,Lufthansa,CC1001,-23700,-24885,Expense
+2025-02-01,IT,Software Licences and IT,Amazon AWS,CC2001,-59000,-61950,Expense
+2025-02-01,Operations,Contracts,Capgemini,CC3001,-162000,-170100,Expense
+2025-02-01,Finance,Other Expenses,KPMG,CC5001,-17800,-18690,Expense
+,,,,,,,Expense
+2025-03-01,Sales,Revenue,Product & Services Revenue,CCREV01,390000,405600,Revenue
+2025-03-01,Sales,Travel,Emirates,CC1001,-24000,-25200,Expense
+2025-03-01,IT,Software Licences and IT,Oracle,CC2001,-60000,-63000,Expense
+2025-03-01,Operations,Contracts,TCS,CC3001,-165000,-173250,Expense
+2025-03-01,Finance,Other Expenses,EY,CC5001,-18000,-18900,Expense
+,,,,,,,Expense
+2025-04-01,Sales,Revenue,Product & Services Revenue,CCREV01,395000,410800,Revenue
+2025-04-01,Sales,Travel,United Airlines,CC1001,-24300,-25515,Expense
+2025-04-01,IT,Software Licences and IT,Google Cloud,CC2001,-61000,-64050,Expense
+2025-04-01,Operations,Contracts,Infosys,CC3001,-168000,-176400,Expense
+2025-04-01,Finance,Other Expenses,PwC,CC5001,-18200,-19110,Expense
+,,,,,,,Expense
+2025-05-01,Sales,Revenue,Product & Services Revenue,CCREV01,400000,416000,Revenue
+2025-05-01,Sales,Travel,Air France,CC1001,-24600,-25830,Expense
+2025-05-01,IT,Software Licences and IT,SAP,CC2001,-62000,-65100,Expense
+2025-05-01,Operations,Contracts,IBM,CC3001,-171000,-179550,Expense
+2025-05-01,Finance,Other Expenses,Baker Tilly,CC5001,-18400,-19320,Expense
+,,,,,,,Expense
+2025-06-01,Sales,Revenue,Product & Services Revenue,CCREV01,405000,421200,Revenue
+2025-06-01,Sales,Travel,Singapore Airlines,CC1001,-24900,-26145,Expense
+2025-06-01,IT,Software Licences and IT,Cisco,CC2001,-63000,-66150,Expense
+2025-06-01,Operations,Contracts,Wipro,CC3001,-174000,-182700,Expense
+2025-06-01,Finance,Other Expenses,Grant Thornton,CC5001,-18600,-19530,Expense
+,,,,,,,Expense
+2025-07-01,Sales,Revenue,Product & Services Revenue,CCREV01,410000,426400,Revenue
+2025-07-01,Sales,Travel,Delta Airlines,CC1001,-25200,-26460,Expense
+2025-07-01,IT,Software Licences and IT,Microsoft,CC2001,-64000,-67200,Expense
+2025-07-01,Operations,Contracts,Accenture,CC3001,-177000,-185850,Expense
+2025-07-01,Finance,Other Expenses,Deloitte,CC5001,-18800,-19740,Expense
+,,,,,,,Expense
+2025-08-01,Sales,Revenue,Product & Services Revenue,CCREV01,415000,431600,Revenue
+2025-08-01,Sales,Travel,Lufthansa,CC1001,-25500,-26775,Expense
+2025-08-01,IT,Software Licences and IT,Amazon AWS,CC2001,-65000,-68250,Expense
+2025-08-01,Operations,Contracts,Capgemini,CC3001,-180000,-189000,Expense
+2025-08-01,Finance,Other Expenses,KPMG,CC5001,-19000,-19950,Expense
+,,,,,,,Expense
+2025-09-01,Sales,Revenue,Product & Services Revenue,CCREV01,420000,436800,Revenue
+2025-09-01,Sales,Travel,Emirates,CC1001,-25800,-27090,Expense
+2025-09-01,IT,Software Licences and IT,Oracle,CC2001,-66000,-69300,Expense
+2025-09-01,Operations,Contracts,TCS,CC3001,-183000,-192150,Expense
+2025-09-01,Finance,Other Expenses,EY,CC5001,-19200,-20160,Expense
+,,,,,,,Expense
+2025-10-01,Sales,Revenue,Product & Services Revenue,CCREV01,425000,442000,Revenue
+2025-10-01,Sales,Travel,United Airlines,CC1001,-26100,-27405,Expense
+2025-10-01,IT,Software Licences and IT,Google Cloud,CC2001,-67000,-70350,Expense
+2025-10-01,Operations,Contracts,Infosys,CC3001,-186000,-195300,Expense
+2025-10-01,Finance,Other Expenses,PwC,CC5001,-19400,-20370,Expense
+,,,,,,,Expense
+2025-11-01,Sales,Revenue,Product & Services Revenue,CCREV01,430000,447200,Revenue
+2025-11-01,Sales,Travel,Air France,CC1001,-26400,-27720,Expense
+2025-11-01,IT,Software Licences and IT,SAP,CC2001,-68000,-71400,Expense
+2025-11-01,Operations,Contracts,IBM,CC3001,-189000,-198450,Expense
+2025-11-01,Finance,Other Expenses,Baker Tilly,CC5001,-19600,-20580,Expense
+,,,,,,,Expense
+2025-12-01,Sales,Revenue,Product & Services Revenue,CCREV01,435000,452400,Revenue
+2025-12-01,Sales,Travel,Singapore Airlines,CC1001,-26700,-28035,Expense
+2025-12-01,IT,Software Licences and IT,Cisco,CC2001,-69000,-72450,Expense
+2025-12-01,Operations,Contracts,Wipro,CC3001,-192000,-201600,Expense
+2025-12-01,Finance,Other Expenses,Grant Thornton,CC5001,-19800,-20790,Expense
+,,,,,,,Expense
+2026-01-01,Sales,Revenue,Product & Services Revenue,CCREV01,440000,457600,Revenue
+2026-01-01,Sales,Travel,Delta Airlines,CC1001,-27000,-28350,Expense
+2026-01-01,IT,Software Licences and IT,Microsoft,CC2001,-70000,-73500,Expense
+2026-01-01,Operations,Contracts,Accenture,CC3001,-195000,-204750,Expense
+2026-01-01,Finance,Other Expenses,Deloitte,CC5001,-20000,-21000,Expense
+,,,,,,,Expense
+2026-02-01,Sales,Revenue,Product & Services Revenue,CCREV01,445000,462800,Revenue
+2026-02-01,Sales,Travel,Lufthansa,CC1001,-27300,-28665,Expense
+2026-02-01,IT,Software Licences and IT,Amazon AWS,CC2001,-71000,-74550,Expense
+2026-02-01,Operations,Contracts,Capgemini,CC3001,-198000,-207900,Expense
+2026-02-01,Finance,Other Expenses,KPMG,CC5001,-20200,-21210,Expense
+,,,,,,,Expense
+2026-03-01,Sales,Revenue,Product & Services Revenue,CCREV01,450000,468000,Revenue
+2026-03-01,Sales,Travel,Emirates,CC1001,-27600,-28980,Expense
+2026-03-01,IT,Software Licences and IT,Oracle,CC2001,-72000,-75600,Expense
+2026-03-01,Operations,Contracts,TCS,CC3001,-201000,-211050,Expense
+2026-03-01,Finance,Other Expenses,EY,CC5001,-20400,-21420,Expense
+,,,,,,,Expense
+2026-04-01,Sales,Revenue,Product & Services Revenue,CCREV01,455000,473200,Revenue
+2026-04-01,Sales,Travel,United Airlines,CC1001,-27900,-29295,Expense
+2026-04-01,IT,Software Licences and IT,Google Cloud,CC2001,-73000,-76650,Expense
+2026-04-01,Operations,Contracts,Infosys,CC3001,-204000,-214200,Expense
+2026-04-01,Finance,Other Expenses,PwC,CC5001,-20600,-21630,Expense
+,,,,,,,Expense
+2026-05-01,Sales,Revenue,Product & Services Revenue,CCREV01,460000,478400,Revenue
+2026-05-01,Sales,Travel,Air France,CC1001,-28200,-29610,Expense
+2026-05-01,IT,Software Licences and IT,SAP,CC2001,-74000,-77700,Expense
+2026-05-01,Operations,Contracts,IBM,CC3001,-207000,-217350,Expense
+2026-05-01,Finance,Other Expenses,Baker Tilly,CC5001,-20800,-21840,Expense
+,,,,,,,Expense
+2026-06-01,Sales,Revenue,Product & Services Revenue,CCREV01,465000,483600,Revenue
+2026-06-01,Sales,Travel,Singapore Airlines,CC1001,-28500,-29925,Expense
+2026-06-01,IT,Software Licences and IT,Cisco,CC2001,-75000,-78750,Expense
+2026-06-01,Operations,Contracts,Wipro,CC3001,-210000,-220500,Expense
+2026-06-01,Finance,Other Expenses,Grant Thornton,CC5001,-21000,-22050,Expense
+,,,,,,,Expense
+2026-07-01,Sales,Revenue,Product & Services Revenue,CCREV01,470000,488800,Revenue
+2026-07-01,Sales,Travel,Delta Airlines,CC1001,-28800,-30240,Expense
+2026-07-01,IT,Software Licences and IT,Microsoft,CC2001,-76000,-79800,Expense
+2026-07-01,Operations,Contracts,Accenture,CC3001,-213000,-223650,Expense
+2026-07-01,Finance,Other Expenses,Deloitte,CC5001,-21200,-22260,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
+,,,,,,,Expense
